@@ -49,6 +49,7 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0268-missing-number/) | Easy |
+| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/0414-third-maximum-number/) | Easy |
 | [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0643-maximum-average-subarray-i/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -80,6 +81,7 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0268-missing-number/) | Easy |
+| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/0414-third-maximum-number/) | Easy |
 | [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
