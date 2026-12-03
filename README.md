@@ -23,11 +23,16 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | 1431 | [Kids With the Greatest Number of Candies](leetcode/week-1/1431-kids-with-the-greatest-number-of-candies) |
 | 1662 | [Check If Two String Arrays are Equivalent](leetcode/week-1/1662-check-if-two-string-arrays-are-equivalent) |
 
-### LeetCode – week 2
+### LeetCode – week 2&3
 
 | # | Problem |
 |---|---|
+| 217 | [Contains Duplicate](leetcode/week-2/0217-contains-duplicate) |
 | 268 | [Missing Number](leetcode/week-2/0268-missing-number) |
+| 414 | [Third Maximum Number](leetcode/week-2/0414-third-maximum-number) |
+| 561 | [Array Partition](leetcode/week-2/0561-array-partition) |
+| 977 | [Squares of a Sorted Array](leetcode/week-2/0977-squares-of-a-sorted-array) |
+| 1544 | [Make The String Great](leetcode/week-2/1544-make-the-string-great) |
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -36,12 +41,12 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0020-valid-parentheses/) | Easy |
-| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/1544-make-the-string-great/) | Easy |
+| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/1544-make-the-string-great/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0020-valid-parentheses/) | Easy |
-| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/1544-make-the-string-great/) | Easy |
+| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/1544-make-the-string-great/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,12 +54,12 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/0217-contains-duplicate/) | Easy |
+| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0268-missing-number/) | Easy |
-| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/0414-third-maximum-number/) | Easy |
-| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
+| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0414-third-maximum-number/) | Easy |
+| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0561-array-partition/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0643-maximum-average-subarray-i/) | Easy |
-| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0977-squares-of-a-sorted-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,7 +69,7 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0003-longest-substring-without-repeating-characters/) | Medium |
-| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/0217-contains-duplicate/) | Easy |
+| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -81,21 +86,21 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/0217-contains-duplicate/) | Easy |
+| [0217-contains-duplicate](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0268-missing-number/) | Easy |
-| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/0414-third-maximum-number/) | Easy |
-| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
-| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0414-third-maximum-number](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0414-third-maximum-number/) | Easy |
+| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0561-array-partition/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
+| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0561-array-partition/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/0561-array-partition/) | Easy |
+| [0561-array-partition](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0561-array-partition/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0977-squares-of-a-sorted-array/) | Easy |
 <!---LeetCode Topics End-->
