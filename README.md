@@ -36,10 +36,12 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0020-valid-parentheses/) | Easy |
+| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/1544-make-the-string-great/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0020-valid-parentheses/) | Easy |
+| [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/1544-make-the-string-great/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
