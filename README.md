@@ -46,6 +46,7 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-1/0020-valid-parentheses/) | Easy |
+| [0225-implement-stack-using-queues](https://github.com/menvo-info/algorithms/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1544-make-the-string-great](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/1544-make-the-string-great/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -103,4 +104,12 @@ Algorithm practice in C/C++: LeetCode solutions and programming fundamentals.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/menvo-info/algorithms/tree/main/leetcode/week-2/0977-squares-of-a-sorted-array/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/menvo-info/algorithms/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/menvo-info/algorithms/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
